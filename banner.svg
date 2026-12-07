@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">Ruan Silva | Desenvolvimento de Software</title>
+  <desc id="desc">Portefólio de estudante com projetos em C++ e Python.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0b1325"/><stop offset="1" stop-color="#143348"/>
+    </linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#7198ad" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="238" rx="26" fill="url(#background)" stroke="#31506b"/>
+  <rect x="2" y="2" width="996" height="236" rx="25" fill="url(#grid)"/>
+  <path d="M52 51h20m-10-10v20" fill="none" stroke="#74e7cf" stroke-width="2"/>
+  <text x="84" y="57" fill="#a8e8dc" font-family="monospace" font-size="17" font-weight="700" letter-spacing="3">PORTEFÓLIO DE ESTUDANTE</text>
+  <text x="52" y="132" fill="#f3f8ff" font-family="sans-serif" font-size="68" font-weight="700">Ruan Silva</text>
+  <text x="55" y="178" fill="#c6d8e9" font-family="sans-serif" font-size="29">Desenvolvimento de Software</text>
+  <rect x="722" y="49" width="224" height="142" rx="16" stroke="#487287" fill="#0b172b"/>
+  <circle cx="744" cy="69" r="3" fill="#80edd9"/><circle cx="757" cy="69" r="3" fill="#6b8eb4"/><circle cx="770" cy="69" r="3" fill="#46617e"/>
+  <path d="M736 84H932" stroke="#254358"/>
+  <text x="746" y="120" fill="#7be8d3" font-family="monospace" font-size="24">&gt; C++</text>
+  <text x="746" y="155" fill="#deeaf7" font-family="monospace" font-size="24">&gt; Python</text>
+</svg>
